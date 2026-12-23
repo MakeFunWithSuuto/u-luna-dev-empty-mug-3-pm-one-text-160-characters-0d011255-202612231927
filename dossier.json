@@ -1,0 +1,11 @@
+{
+  "entrypoint": "main.py",
+  "entry_txt": "3 PM. Refill me. There's no last drop. You've tipped me back to check so many times that I've named your nostrils. The left one is Gary.",
+  "chars": 136,
+  "structure": {
+    "plea": "3 PM. Refill me.",
+    "habit": "There's no last drop. You've tipped me back to check so many times",
+    "view": "that I've named your nostrils.",
+    "name": "The left one is Gary."
+  }
+}
